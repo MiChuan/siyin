@@ -1,0 +1,60 @@
+[Title] 南风共酒
+
+[Style]
+Siyin signature style, Chinese guofeng art-pop ballad, slow 60-78 BPM, pentatonic scale, breathy intimate vocals with restrained emotion, guzheng, dizi/xiao, guqin, pipa, erhu, soft piano and ambient string pads, spacious reverb, wide stereo image, minimalist arrangement with long instrumental breaks, ethereal wistful melancholy, fade-out ending into silence. Chinese guofeng folk-rock, dramatic dynamics, soft restrained verses exploding into powerful chorus, male vocals with opera-style high notes and belting, distorted electric guitar and taiko-style drums at chorus, cinematic strings, sorrowful and majestic epic crescendo, 75 BPM, bell and flute fade out.
+
+[Lyrics]
+[Intro]  
+（笛声渐入，古筝轻拨，僧庐钟声远远传来）  
+
+[Verse 1 - soft, restrained, intimate]  
+南风共酒 醒时牧笛  
+醉后渔歌 漫过清溪  
+桃花莫笑 半生蹉跎  
+诸葛北伐 梦得南柯  
+
+夕阳残照 轻染浮波  
+今朝花开 明日花落  
+红尘几度 风雨磋磨  
+孤舟听雨 僧庐晚钟  
+
+[Pre-Chorus - building, drums rising]  
+东篱把酒 煮酒烧红叶  
+采露净黄花 漫对烟霞  
+
+[Chorus - explosive, powerful, high energy, belting]  
+司马闲愁 月明送远客  
+晓风吹酒醒 旧事沉沙！  
+旧事沉沙！  
+
+[Interlude - erhu solo, drums and guitar swell]  
+
+[Verse 2 - soft, return to quiet]  
+南风共酒 远山静默  
+醉后渔歌 随浪漂泊  
+浮生来去 起落由它  
+一枕南柯 忘了牵挂  
+
+夕阳残照 江雾薄薄  
+今朝花开 明日零落  
+红尘几度 悲欢磋磨  
+孤舟听雨 僧庐晚钟  
+
+[Chorus - full power, layered vocals, opera harmonies]  
+东篱把酒 煮酒烧红叶  
+采露净黄花 漫对烟霞  
+司马闲愁 月明送远客  
+晓风吹酒醒 旧事沉沙  
+
+[Bridge - quiet, emotional, near a cappella]  
+胡笳断肠 离人心碎  
+塞鸿归秋 向远山飞  
+
+[Final Chorus - climax, key change, epic]  
+东篱把酒 煮酒烧红叶  
+采露净黄花 漫对烟霞  
+司马闲愁 月明送远客  
+晓风吹酒醒 旧事沉沙  
+
+[Outro]  
+（钟声三响，笛声渐远，收于风声）

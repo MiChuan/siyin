@@ -1,0 +1,56 @@
+[Title] 春夜宴
+
+[Style]
+Siyin signature style, Chinese guofeng art-pop ballad, slow 60-78 BPM, pentatonic scale, breathy intimate vocals with restrained emotion, guzheng, dizi/xiao, guqin, pipa, erhu, soft piano and ambient string pads, spacious reverb, wide stereo image, minimalist arrangement with long instrumental breaks, ethereal wistful melancholy, fade-out ending into silence. Warm refined moonlit garden banquet, 60-70 BPM, guqin harmonics and bianzhong chime opening, dizi and guzheng interplay, shakuhachi, light wooden percussion, graceful female vocals with breathy chant-like phrasing and subtle operatic turns in chorus, restrained "life is a dream" melancholy, water drops and wind chimes fade out.
+
+[Lyrics]
+[Verse 1]
+（古琴泛音与编钟引入，轻声吟诵）
+天地为万物逆旅
+光阴为百代过客
+浮生若梦 为欢几何
+秉烛夜游 莫负春宵
+
+[Verse 2]
+阳春烟景 锦绣文章
+桃花芳园 天伦乐事
+群季俊秀 皆为惠连
+吾人咏歌 独惭康乐
+
+[Chorus]
+幽赏未已 高谈转清
+琼筵坐花 羽觞醉月
+不有佳咏 何伸雅怀
+如诗不成 罚酒数杯
+
+[Instrumental Break]
+（竹笛与琵琶对答，尺八低吟，古筝流水音型）
+
+[Verse 3]
+天地为万物逆旅
+光阴为百代过客
+浮生若梦 为欢几何
+秉烛夜游 莫负春宵
+
+[Verse 4]
+阳春烟景 锦绣文章
+桃花芳园 天伦乐事
+群季俊秀 皆为惠连
+吾人咏歌 独惭康乐
+
+[Chorus]
+幽赏未已 高谈转清
+琼筵坐花 羽觞醉月
+不有佳咏 何伸雅怀
+如诗不成 醉卧花间
+
+[Bridge]
+（戏腔轻转，二胡渐起）
+浮生若梦兮 为欢几何
+月照芳园兮 羽觞清歌
+
+[Outro]
+（气声轻吟，渐弱渐远）
+浮生若梦 为欢几何……
+浮生若梦 为欢几何……
+（编钟一击，水滴声与风铃渐隐）

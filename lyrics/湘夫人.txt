@@ -1,0 +1,45 @@
+[Title] 湘夫人
+
+[Style]
+Siyin signature style, Chinese guofeng art-pop ballad, slow 60-78 BPM, pentatonic scale, breathy intimate vocals with restrained emotion, guzheng, dizi/xiao, guqin, pipa, erhu, soft piano and ambient string pads, spacious reverb, wide stereo image, minimalist arrangement with long instrumental breaks, ethereal wistful melancholy, fade-out ending into silence. Chu Ci ritual chant, 65 BPM, D shang mode, ethereal female chant vocals with drawn-out syllables and light sighs, guqin harmonics, bianzhong chimes and xiao, lake water and autumn wind ambience, dreamlike modulation, rain on lotus leaves, fading into night.
+
+[Lyrics]
+(演唱提示: 楚辞吟唱风格, "兮"字为拖腔气口, 轻叹处理, 不重读)
+
+[Intro]
+(器乐: 湖水拍岸+秋风拂苇 → 编钟三记深钟 → 古琴泛音 + 箫独白渐入)
+
+[Verse 1] (极弱起, 气声吟唱, 远处编钟低鸣)
+帝子降兮北渚，目眇眇兮愁予。
+袅袅兮秋风，洞庭波兮木叶下。
+(风声微扬, 一片落叶轻触水面)
+登白薠兮骋望，与佳期兮夕张。
+鸟何萃兮苹中，罾何为兮木上。
+(段尾: 一只水鸟远处孤独啼鸣)
+
+[Verse 2] (古筝琶音渐入, 潺潺流水声与乐声交融)
+沅有芷兮澧有兰，思公子兮未敢言。
+荒忽兮远望，观流水兮潺湲。
+麋何食兮庭中？蛟何为兮水裔？
+朝驰余马兮江皋，夕济兮西澨。
+
+[Verse 3] (远雷隐约一声 → 转调明亮如幻梦, 高音区编钟群星闪烁, 风铃声随风轻响)
+闻佳人兮召予，将腾驾兮偕逝。
+筑室兮水中，葺之兮荷盖；
+荪壁兮紫坛，播芳椒兮成堂；
+桂栋兮兰橑，辛夷楣兮药房；
+
+[Verse 4] (情绪最饱满, 琵琶轮指轻托人声, 细雨轻打荷叶, 滴滴空灵)
+罔薜荔兮为帷，擗蕙櫋兮既张；
+白玉兮为镇，疏石兰兮为芳；
+芷葺兮荷屋，缭之兮杜衡。
+合百草兮实庭，建芳馨兮庑门。
+
+[Verse 5] (骤然回落, 风声渐紧如灵驾远去 → 万籁俱寂 → 一记深远编钟)
+九嶷缤兮并迎，灵之来兮如云。
+揖余袂兮江中，遗余褋兮澧浦。
+搴汀洲兮杜若，将以遗褋兮远者；
+时不可兮骤得，聊逍遥兮容与！
+
+[Outro]
+(人声哼鸣渐远 → 一记编钟余音不散 → 箫声独留 → 秋虫渐弱, 暮色入夜 → 湖水声与风声淡出)

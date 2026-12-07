@@ -1,0 +1,72 @@
+[Title] 楚人歌
+
+[Style]
+Siyin signature style, Chinese guofeng art-pop ballad, slow 60-78 BPM, pentatonic scale, breathy intimate vocals with restrained emotion, guzheng, dizi/xiao, guqin, pipa, erhu, soft piano and ambient string pads, spacious reverb, wide stereo image, minimalist arrangement with long instrumental breaks, ethereal wistful melancholy, fade-out ending into silence. Chu Ci romantic poetry tradition, ethereal and distant epic cinematic atmosphere, deep male ancient-style vocals, guzheng glissando, pipa tremolo, bianzhong chime bells and dagu war drum, lush orchestral strings, time-lament motif, fading flute solo.
+
+[Lyrics]
+
+[Intro]
+(埙声幽起 古琴泛音 钟磬一声 远山回响)
+啊——
+溯洄兮 上下求索
+
+[Verse 1]
+白山黑水红枫绿竹
+琴棋书画
+歌诗酒茶
+玉树琼枝金露银霜
+朝饮木兰之坠露兮
+夕餐秋菊之落英
+云霓来御 鸾凰振翼
+望舒飞廉 奔月逐日
+
+[Verse 2]
+揽四极 历九州
+瑶台偃蹇
+占天命 游寰宇
+年岁未晏
+驾八龙之婉婉兮
+载云旗之委蛇
+路漫漫其修远兮
+吾将上下而求索
+
+[Interlude]
+(笛箫对答 筝琶轮指 弦乐渐起 若有若无)
+
+[Chorus 1]
+恐年岁之不吾与
+草木零落 美人迟暮
+惟草木之零落兮
+恐美人之迟暮
+乘骐骥以驰骋兮
+折木饮马 相羊彷徨
+
+[Chorus 2]
+云霞嗳嗳将歇
+焚膏继夜 添灯长明
+净空残月 庭下竹苑
+光影斑驳陆离
+时缤纷其变易兮
+又何可以淹留
+
+[Bridge]
+(低吟清唱 人声渐弱)
+日月忽其不淹兮
+春与秋其代序
+路曼曼其修远兮
+魂兮归来 江水汤汤
+浮游尘埃之外
+不获世之滋垢
+
+[Final Chorus]
+恐年岁之不吾与
+朝搴阰之木兰兮
+夕揽洲之宿莽
+折木饮马 独立苍茫
+
+[Outro]
+(埙声渐远 磬音一击 余韵袅袅)
+沧浪之水清兮
+可以濯吾缨……
+啊——
+(渐弱收尾)

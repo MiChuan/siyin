@@ -1,0 +1,54 @@
+[Title] 江南韵
+
+[Style]
+Siyin signature style, Chinese guofeng art-pop ballad, slow 60-78 BPM, pentatonic scale, breathy intimate vocals with restrained emotion, guzheng, dizi/xiao, guqin, pipa, erhu, soft piano and ambient string pads, spacious reverb, wide stereo image, minimalist arrangement with long instrumental breaks, ethereal wistful melancholy, fade-out ending into silence. Ethereal cinematic New Age, ink-wash Jiangnan landscapes and West Lake scenes, guzheng and erhu lead, gentle female vocals, distant and dreamlike, spacious soundscape.
+
+[Lyrics]
+[Verse 1]
+山市晴岚 雾气漫漫
+远浦帆归 渡口孤单
+平沙落雁 划破云端
+潇湘夜雨 湿了罗衫
+江天暮雪 苍茫一片
+洞庭秋月 照着无眠
+
+[Chorus]
+看 水墨流转
+这山河 渲染画卷
+是谁在 风中长叹
+梦回那 千年之前
+
+[Verse 2]
+苏堤春晓 杨柳如烟
+曲院风荷 醉在心田
+平湖秋月 水波连天
+断桥残雪 故事流传
+柳浪闻莺 唤醒流年
+花港观鱼 游在人间
+
+[Chorus]
+听 涟漪轻弹
+这江南 岁月温婉
+风吹过 湖面微澜
+许下个 永恒誓言
+
+[Verse 3]
+雷峰夕照 染红了山
+双峰入云 翠色如环
+云栖竹径 幽静深远
+九溪烟树 梦境一般
+南屏晚钟 敲响耳畔
+三潭印月 沉醉波澜
+
+[Bridge]
+走过许多路 看过许多景
+风景虽美 终究是浮云
+那一程 山水一程
+那一程 聚散无声
+
+[Outro]
+岁月忽晚
+难越关山
+难越 关山…
+
+[End]

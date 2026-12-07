@@ -1,0 +1,65 @@
+[Title] 少年游
+
+[Style]
+Siyin signature style, Chinese guofeng art-pop ballad, slow 60-78 BPM, pentatonic scale, breathy intimate vocals with restrained emotion, guzheng, dizi/xiao, guqin, pipa, erhu, soft piano and ambient string pads, spacious reverb, wide stereo image, minimalist arrangement with long instrumental breaks, ethereal wistful melancholy, fade-out ending into silence. Nostalgic ballad of youth and lost ambitions, xiao and guqin intro with autumn desolation, male vocals, sparse guitar and light percussion in the low section, one-beat silence before full-band explosion with war drum at chorus, cinematic strings, outro with clinking cups, a long sigh and river ambience fading out.
+
+[Lyrics]
+【主歌 A1】
+昔年秋风满青袖
+白衣策马不知愁
+凭栏剑舞指星斗
+江湖一梦红尘奔走
+
+【主歌 A2】
+散入河川各自漂流
+风雪染白少年头
+尺素渐稀梦难留
+几回寒暑偷换春秋
+
+【导歌 B】
+汀洲芦叶又惊秋
+寒沙浅水漫西流
+故地重临寻旧迹
+唯有长风满眼眸
+
+【副歌 C】
+二十年重过南楼
+旧知己何来新愁
+欲买桂花同载酒
+终不似，少年游
+
+【主歌 A3】
+席间笑语欲语还休 
+半生风雨各自熬透
+若问当年未竟的梦 
+举杯低头饮尽残酒
+
+【导歌 B】
+汀洲芦叶又惊秋
+寒沙浅水漫西流
+故地重临寻旧迹
+唯有长风满眼眸
+
+【副歌 C】
+二十年重过南楼
+旧知己何来新愁
+欲买桂花同载酒
+终不似，少年游
+
+【桥段 D】
+桂花依旧香满枝头
+浊酒入喉烫作荒秋
+千帆过尽谁在等候
+谁把长剑换作扁舟
+
+【副歌 C】（情感推向高潮）
+二十年重过南楼！
+旧知己何来新愁！
+欲买桂花同载酒
+终不似，少年游！
+
+【尾奏 Outro】
+江月不知人白头
+风吹过，南楼秋
+一江水，向东流
+留一捧，桂花酒……（渐弱）

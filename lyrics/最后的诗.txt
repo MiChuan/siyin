@@ -1,0 +1,60 @@
+[Title] 最后的诗
+
+[Style]
+Siyin signature style, Chinese guofeng art-pop ballad, slow 60-78 BPM, pentatonic scale, breathy intimate vocals with restrained emotion, guzheng, dizi/xiao, guqin, pipa, erhu, soft piano and ambient string pads, spacious reverb, wide stereo image, minimalist arrangement with long instrumental breaks, ethereal wistful melancholy, fade-out ending into silence. Sad cinematic ballad, male vocals alternating with spoken word, piano and cello lead, intimate confessional mood of lost love, sentimental and deeply emotional, fading into silence.
+
+[Lyrics]
+[Instrumental Intro]
+(钢琴与大提琴独奏，营造孤寂氛围)
+[Spoken Word]
+今夜我可以写出最悲伤的诗句。
+写，比如，“夜空洒满繁星，
+蓝色星光在远方颤抖”。
+夜风在天空回旋和歌唱。
+今夜我可以写下最悲伤的诗词。
+我爱她，而有时她也爱我。
+[Verse 1]
+在许多这样的夜里，
+我曾把她拥入怀中。
+在无垠的星空下，
+我吻她千千万万遍。
+[Spoken Word]
+她爱我，有时我也爱她。
+我怎么能不爱她深邃的眼睛。
+今夜我可以写完最悲伤的诗歌。
+想到我不能拥有她，
+感觉我已然失去她。
+[Verse 2]
+听见无边的漫漫长夜，
+因为没有她而更加漫长。
+诗句坠入心底，
+露珠坠落草地。
+[Spoken Word]
+没关系，我的爱不能留住她。
+夜静星繁，可她不在我身旁。
+仅此而已，孤独的人在远方歌唱，
+在很远很远的地方。
+我的灵魂，不甘于就此失去她。
+为了靠近她，我的目光四处找寻。
+心向往她，可她不在我身边。
+[Chorus]
+同样的月光，染白同样的树。
+后来的我们，如今已过沧海桑田。
+我不爱她了，真的真的，
+但我曾是多么爱她。
+我的声音追着晚风，
+晚风吹啊吹，轻拂她的耳畔。
+[Bridge]
+她会属于另一个人，就像从前属于我。
+她的呢喃，清澈的身体，沉静的眼睛。
+我不再爱她，我真的真的，
+但也许我还爱她。
+相爱多么短暂，遗忘却如此漫长。
+[Chorus]
+因为无数个夜晚，
+她曾拥我入怀中，
+我的心灵，不甘心从此失去她。
+[Spoken Outro]
+纵然她给我最后一次心碎，
+而这是给她写下的最后诗篇。
+[End]

@@ -1,0 +1,78 @@
+[Title] 燕歌行
+
+[Style]
+Siyin signature style, Chinese guofeng art-pop ballad, slow 60-78 BPM, pentatonic scale, breathy intimate vocals with restrained emotion, guzheng, dizi/xiao, guqin, pipa, erhu, soft piano and ambient string pads, spacious reverb, wide stereo image, minimalist arrangement with long instrumental breaks, ethereal wistful melancholy, fade-out ending into silence. Wei-Jin yuefu classical ballad, 63 BPM, autumn desolation, female soft breathy whispery vocals, no opera vocals, no drums, no electronic instruments, guqin, dongxiao and guzheng with ambient strings, subtle wind ambience, long song structure with key modulation in the second half.
+
+[Lyrics]
+[Intro: solo guqin, gentle wind ambience, sparse and cold]
+
+[Verse 1]
+秋风萧瑟天气凉
+草木摇落露为霜
+群燕辞归鹄南翔
+(solo guqin, low strings pad, calm desolate vocals)
+
+[Verse 2]
+念君客游思断肠
+慊慊思归恋故乡
+何为淹留寄他方
+(dongxiao enters, soft tender vocals)
+
+[Verse 3]
+倩影茕茕守空房
+忧来思君不敢忘
+不觉泪下沾衣裳
+(guzheng harmonics, thicker strings, sorrowful restrained)
+
+[Pre-Chorus]
+援琴鸣弦发清商
+短歌微吟不能长
+(guqin lead, hesitant choked emotion)
+
+[Verse 4]
+明月皎皎照我床
+星汉西流夜未央
+(minimal instrumentation, ethereal night, distant soft vocals)
+
+[Chorus]
+牵牛织女遥相望
+尔独何辜限河梁
+(strings swell, dongxiao solo, deepest emotion)
+
+[Interlude: guqin solo, modulating up, dongxiao echo, wind ambience]
+
+[Bridge: same lyrics, new melody, higher key]
+秋风萧瑟天气凉
+草木摇落露为霜
+群燕辞归鹄南翔
+(dongxiao lead instead of guqin, warmer tone)
+
+[Verse: melodic variation, soft dynamics]
+念君客游思断肠
+慊慊思归恋故乡
+何为淹留寄他方
+(strings and guzheng weaving, tender longing)
+
+[Verse: guzheng tremolo, deeper emotion]
+倩影茕茕守空房
+忧来思君不敢忘
+不觉泪下沾衣裳
+(thicker arrangement, restrained sorrow)
+
+[Pre-Chorus: whispered vocals, minimal, intimate]
+援琴鸣弦发清商
+短歌微吟不能长
+(almost a cappella, guqin answering phrases)
+
+[Verse: ethereal, distant vocals, sparse]
+明月皎皎照我床
+星汉西流夜未央
+(quiet night sky atmosphere, stars imagery)
+
+[Final Chorus: key change, fuller strings, female harmony vocals]
+牵牛织女遥相望
+尔独何辜限河梁
+尔独何辜限河梁
+(strings and dongxiao soar, emotional climax, layered harmonies)
+
+[Outro: guqin fading, wind ambience, long silence, fade out slowly]
